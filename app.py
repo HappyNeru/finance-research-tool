@@ -1,7 +1,7 @@
 import streamlit as st
 import anthropic
 
-client = anthropic.Anthropic()
+client = anthropic.Anthropic(api_key=st.secrets["ANTHROPIC_API_KEY"])
 
 st.title("Finance Research Brief Generator")
 st.write("Professionelle Unternehmensanalyse powered by Claude")
